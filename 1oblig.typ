@@ -1,3 +1,6 @@
+#import "@preview/fletcher:0.5.8" as fletcher: diagram, node, edge
+#import "@preview/pinit:0.2.2": *
+
 #set enum(numbering: "(a)")
 #set page(numbering: "1")
 #set text(lang: "nb")
@@ -112,9 +115,13 @@ Slik kan det altså gjøres med syntaktiske omskrivinger, men det kan også vise
     [1], [0], [0], [1], [0], [0], [0], [0], [0], [1], [1], [1], [0], [1], [0], [1], [1], [0], [1], [0], [0], [1], [1], [1], [0], [1], [1], [0], [1], [0], [0], [1], [0], [0], [1], [1], [1], [0], [1], [0],
     [1], [0], [1], [1], [0], [0], [0], [1], [0], [1], [1], [1], [0], [1], [1], [1], [1], [0], [1], [1], [0], [1], [1], [1], [0], [1], [0], [1], [1], [0], [0], [1], [1], [0], [1], [1], [1], [0], [1], [1],
     [1], [1], [0], [1], [0], [1], [0], [0], [0], [1], [0], [0], [1], [0], [0], [1], [1], [1], [0], [0], [0], [1], [1], [0], [1], [1], [1], [0], [1], [1], [1], [0], [0], [0], [1], [1], [0], [1], [0], [0],
-    [1], [1], [1], [1], [1], [1], [1], [1], [0], [1], [0], [0], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [0], [0], [1], [0], [0], [1], [1], [1], [1], [1], [1], [0], [1], [1], [0], [1], [1], [1],
+    [1], [1], [1], [1], [1#pin(1)], [1], [1], [1], [0], [1], [0], [0], [1], [1#pin(2)], [1], [1], [1#pin(3)], [1], [1], [1], [#pin(4)1], [1], [0], [0], [1], [0], [0], [1], [1], [1], [1], [#pin(5)1], [1], [0], [1], [#pin(6)1], [0], [1], [1], [1],
   )
 }
+
+#pinit-fletcher-edge(fletcher,1,end:4,bend:-20deg,(1,0),stroke: rgb("#cbe1b7")+1pt)
+#pinit-fletcher-edge(fletcher,2,end:5,bend:-20deg,(1,0),stroke: rgb("#e9c9ba")+1pt)
+#pinit-fletcher-edge(fletcher,3,end:6,bend:-20deg,(1,0),stroke: rgb("#c2dbe4")+1pt)
 
 For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøren i formelen, og jeg har koblet parenes sammen ved deres hovedoperatører med linje og delt farge. På figuren kan vi se at de orginale versjonene av parene med formler har samme verdi i alle valueringer.
 
@@ -148,14 +155,16 @@ For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøre
     table.hline(),
     [0], [0], [0], [0], [0], [0], [0], [1], [0], [0], [0], [0], [0],
     [0], [0], [1], [0], [0], [0], [0], [1], [1], [1], [0], [0], [0],
-    [0], [1], [0], [0], [1], [1], [0], [1], [0], [0], [0], [1], [0],
-    [0], [1], [1], [0], [1], [1], [0], [1], [1], [1], [1], [1], [0],
-    [1], [0], [0], [1], [1], [0], [1], [0], [0], [0], [0], [0], [1],
-    [1], [0], [1], [1], [1], [0], [1], [1], [1], [1], [0], [0], [1],
-    [1], [1], [0], [1], [1], [1], [1], [0], [0], [0], [0], [1], [1],
-    [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1],
+    [0], [1], [0], [0], [1#pin(10)], [1], [0], [#pin(11)1], [0], [0], [#pin(12)0], [1], [0],
+    [0], [1], [1], [0], [1#pin(13)], [1], [0], [#pin(14)1], [1], [1], [#pin(15)1], [1], [#pin(16)0],
+    [1], [0], [0], [1], [1#pin(17)], [0], [1], [#pin(18)0], [0], [0], [0], [0], [1],
+    [1], [0], [1], [1], [1#pin(19)], [0], [1], [#pin(20)1], [1], [1], [#pin(21)0], [0], [1],
+    [1], [1], [0], [1], [1#pin(22)], [1], [1], [#pin(23)0], [0], [0], [0], [1], [1],
+    [1], [1], [1], [1], [1#pin(24)], [1], [1], [#pin(25)1], [1], [1], [#pin(26)1], [1], [#pin(27)1],
   )
 }
+
+#pinit-fletcher-edge(fletcher,10,end:11,bend:-20deg,(1,0),stroke: rgb("#cbe1b7")+1pt)
 
 Dette er ikke et gyldig argument fordi $A$ er ikke sann i alle valuasjoner der dens premisser er sann.
 #linebreak()
