@@ -187,13 +187,11 @@ Dette er ikke et gyldig argument fordi $A$ er ikke sann i alle valuasjoner der d
     [0], [1], [0], [0], [0], [0], [0], [1], [1], [0], [0], [0],
     [0], [1], [1], [0], [0], [1], [1], [1], [1], [0], [1], [1],
     [1], [0], [0], [1], [0], [0], [0], [1], [0], [1], [0], [0],
-    [1], [0], [1], [1], [1#pin(30)], [1], [1], [#pin(31)0], [0], [1], [1], [1],
+    [1], [0], [1], [1], [1], [1], [1], [0], [0], [1], [1], [1],
     [1], [1], [0], [1], [0], [0], [0], [1], [1], [1], [0], [0],
-    [1], [1], [1], [1], [1#pin(32)], [1], [1], [#pin(33)1], [1], [1], [#pin(34)1], [1],
+    [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1],
   )
 }
-
-#pinit-fletcher-edge(fletcher,30,end:31,bend:-20deg,(1,0),stroke: rgb("#cbe1b7")+1pt)
 
 Dette er et gyldig argument fordi i alle valuasjoner der alle premissene samtidig er gyldig, er konklusjonen gyldig.
 
