@@ -1,3 +1,6 @@
+#import "@preview/cetz:0.4.2"
+#import "@preview/mannot:0.3.1": *
+
 #set enum(numbering: "(a)")
 #set page(numbering: "1")
 #set text(lang: "nb")
@@ -112,9 +115,21 @@ Slik kan det altså gjøres med syntaktiske omskrivinger, men det kan også vise
     [1], [0], [0], [1], [0], [0], [0], [0], [0], [1], [1], [1], [0], [1], [0], [1], [1], [0], [1], [0], [0], [1], [1], [1], [0], [1], [1], [0], [1], [0], [0], [1], [0], [0], [1], [1], [1], [0], [1], [0],
     [1], [0], [1], [1], [0], [0], [0], [1], [0], [1], [1], [1], [0], [1], [1], [1], [1], [0], [1], [1], [0], [1], [1], [1], [0], [1], [0], [1], [1], [0], [0], [1], [1], [0], [1], [1], [1], [0], [1], [1],
     [1], [1], [0], [1], [0], [1], [0], [0], [0], [1], [0], [0], [1], [0], [0], [1], [1], [1], [0], [0], [0], [1], [1], [0], [1], [1], [1], [0], [1], [1], [1], [0], [0], [0], [1], [1], [0], [1], [0], [0],
-    [1], [1], [1], [1], [1], [1], [1], [1], [0], [1], [0], [0], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [0], [0], [1], [0], [0], [1], [1], [1], [1], [1], [1], [0], [1], [1], [0], [1], [1], [1],
+    [1], [1], [1], [1], [#markhl([1],tag: <a>,fill: rgb("eff5ea"))], [1], [1], [1], [0], [1], [0], [0], [1], [#markhl([1],tag: <b>,fill: rgb("f5eaea"))], [1], [1], [#markhl([1],tag: <c>,fill: rgb("EAF2F5"))], [1], [1], [1], [#markhl([1],tag: <d>,fill: rgb("eff5ea"))], [1], [0], [0], [1], [0], [0], [1], [1], [1], [1], [#markhl([1],tag: <e>,fill: rgb("f5eaea"))], [1], [0], [1], [#markhl([1],tag: <f>,fill: rgb("EAF2F5"))], [0], [1], [1], [1],
   )
 }
+
+#annot-cetz(
+  (<a>, <b>, <c>, <d>, <e>, <f>),
+  cetz,
+  {
+    import cetz.draw: *
+    // set-style(mark: (start: "straight", end: "straight"))
+    bezier-through("a.south",(rel: (x: 2, y: -0.5)),"d.south",stroke: rgb("#cbe1b7"))
+    bezier-through("b.south",(rel: (x: 2, y: -0.5)),"e.south",stroke: rgb("#e9c9ba"))
+    bezier-through("c.south",(rel: (x: 2, y: -0.5)),"f.south",stroke: rgb("#c2dbe4"))
+  },
+)
 
 For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøren i formelen, og jeg har koblet parenes sammen ved deres hovedoperatører med linje og delt farge. På figuren kan vi se at de orginale versjonene av parene med formler har samme verdi i alle valueringer.
 
@@ -148,14 +163,28 @@ For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøre
     table.hline(),
     [0], [0], [0], [0], [0], [0], [0], [1], [0], [0], [0], [0], [0],
     [0], [0], [1], [0], [0], [0], [0], [1], [1], [1], [0], [0], [0],
-    [0], [1], [0], [0], [1], [1], [0], [1], [0], [0], [0], [1], [0],
-    [0], [1], [1], [0], [1], [1], [0], [1], [1], [1], [1], [1], [0],
-    [1], [0], [0], [1], [1], [0], [1], [0], [0], [0], [0], [0], [1],
-    [1], [0], [1], [1], [1], [0], [1], [1], [1], [1], [0], [0], [1],
-    [1], [1], [0], [1], [1], [1], [1], [0], [0], [0], [0], [1], [1],
-    [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1],
+    [0], [1], [0], [0], markhl([1],tag: <a2>,fill: rgb("EAF2F5")), [1], [0], markhl([1],tag: <b2>,fill: rgb("EAF2F5")), [0], [0], markhl([0],tag: <c2>,fill: rgb("EAF2F5")), [1], [0],
+    [0], [1], [1], [0], markhl([1],tag: <d2>,fill: rgb("EAF2F5")), [1], [0], markhl([1],tag: <e2>,fill: rgb("EAF2F5")), [1], [1], markhl([1],tag: <f2>,fill: rgb("EAF2F5")), [1], markhl([0],tag: <g2>,fill: rgb("f5eaea")),
+    [1], [0], [0], [1], markhl([1],tag: <h2>,fill: rgb("EAF2F5")), [0], [1], markhl([0],tag: <j2>,fill: rgb("f5eaea")), [0], [0], [0], [0], [1],
+    [1], [0], [1], [1], markhl([1],tag: <k2>,fill: rgb("EAF2F5")), [0], [1], markhl([1],tag: <l2>,fill: rgb("EAF2F5")), [1], [1], markhl([0],tag: <m2>,fill: rgb("f5eaea")), [0], [1],
+    [1], [1], [0], [1], markhl([1],tag: <n2>,fill: rgb("EAF2F5")), [1], [1], markhl([0],tag: <o2>,fill: rgb("f5eaea")), [0], [0], [0], [1], [1],
+    [1], [1], [1], [1], markhl([1],tag: <p2>,fill: rgb("EAF2F5")), [1], [1], markhl([1],tag: <q2>,fill: rgb("EAF2F5")), [1], [1], markhl([1],tag: <r2>,fill: rgb("EAF2F5")), [1], markhl([1],tag: <s2>,fill: rgb("EAF2F5")),
   )
 }
+
+#annot-cetz(
+  (<a2>, <b2>, <c2>, <d2>, <e2>, <f2>, <g2>, <h2>, <j2>, <k2>, <l2>, <m2>, <n2>, <o2>, <p2>, <q2>, <r2>, <s2>),
+  cetz,
+  {
+    import cetz.draw: *
+    set-style(mark: (end: "straight"))
+
+    bezier-through("a2.east",(),"b2.west",stroke: rgb("#c2dbe4"))
+    // bezier-through("a2.north",(rel: (x: 1, y: 0.3)),"d2.north",stroke: rgb("#c2dbe4"))
+    // bezier-through("b2.north",(rel: (x: 1, y: 0.3)),"d2.north",stroke: rgb("#c2dbe4"))
+    // bezier-through("c2.north",(rel: (x: 1, y: 0.3)),"d2.north",stroke: rgb("#c2dbe4"))
+  },
+)
 
 Dette er ikke et gyldig argument fordi $A$ er ikke sann i alle valuasjoner der dens premisser er sann.
 #linebreak()
@@ -187,11 +216,30 @@ Dette er ikke et gyldig argument fordi $A$ er ikke sann i alle valuasjoner der d
     [0], [1], [0], [0], [0], [0], [0], [1], [1], [0], [0], [0],
     [0], [1], [1], [0], [0], [1], [1], [1], [1], [0], [1], [1],
     [1], [0], [0], [1], [0], [0], [0], [1], [0], [1], [0], [0],
-    [1], [0], [1], [1], [1], [1], [1], [0], [0], [1], [1], [1],
+    [1], [0], [1], [1], markhl([1],tag: <d3>,fill: rgb("EAF2F5")), [1], [1], markhl([0],tag: <e3>,fill: rgb("f5eaea")), [0], [1], [1], [1],
     [1], [1], [0], [1], [0], [0], [0], [1], [1], [1], [0], [0],
-    [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1],
+    [1], [1], [1], [1], markhl([1],tag: <a3>,fill: rgb("EAF2F5")), [1], [1], markhl([1],tag: <b3>,fill: rgb("EAF2F5")), [1], [1], markhl([1],tag: <c3>,fill: rgb("EAF2F5")), [1],
   )
 }
+// markhl([1],tag: <a3>,fill: rgb("EAF2F5"))
+// markhl([1],tag: <b3>,fill: rgb("EAF2F5"))
+// markhl([1],tag: <c3>,fill: rgb("EAF2F5"))
+// markhl([1],tag: <d3>,fill: rgb("f5eaea"))
+
+#annot-cetz(
+  (<a3>, <b3>, <c3>, <d3>, <e3>),
+  cetz,
+  {
+    import cetz.draw: *
+    set-style(mark: (end: "straight"))
+    bezier-through("a3.east",(rel: (x: 1, y: 0.2)),"b3.west",stroke: rgb("#c2dbe4"))
+    bezier-through("b3.east",(rel: (x: 1, y: 0.2)),"c3.west",stroke: rgb("#c2dbe4"))
+    set-style(mark: (end: "star"))
+    bezier-through("d3.east",(rel: (x: 1, y: 0.2)),"e3.west",stroke: rgb("#e9c9ba"))
+    // bezier-through("b3.north",(rel: (x: 1, y: 0.3)),"d3.north",stroke: rgb("#c2dbe4"))
+    // bezier-through("c3.north",(rel: (x: 1, y: 0.3)),"d3.north",stroke: rgb("#c2dbe4"))
+  },
+)
 
 Dette er et gyldig argument fordi i alle valuasjoner der alle premissene samtidig er gyldig, er konklusjonen gyldig.
 
