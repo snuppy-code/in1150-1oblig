@@ -116,7 +116,7 @@ Slik kan det altså gjøres med syntaktiske omskrivinger, men det kan også vise
   )
 }
 
-For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøren i formelen, og jeg har koblet parenes sammen ved deres hovedoperatører med linje og delt farge. På figuren kan vi se at de orginale versjonene av parene med formler har samme verdi i alle valueringer.
+For hver formel har jeg fargelagt kolonnen som viser verdien til hovedoperatøren i formelen. Jeg har koblet parene sammen med delt farge. På figuren kan vi se at de orginale versjonene av parene med formler har samme verdi i alle valueringer.
 
 = Kapittel 4
 == 4.3
